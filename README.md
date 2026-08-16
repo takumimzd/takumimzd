@@ -44,7 +44,6 @@
 
 ### 🏃[個人ブログ](https://write-down.com)
 <!-- BLOG-POST-LIST:START -->
-- [ペン画調メカのポモドーロタイマー「kiri」を作りました](https://write-down.com/posts/kiri-pomodoro-timer/)
 - [PRを小さくするには、PBIを小さくすれば良いのでは](https://write-down.com/posts/small-pr-small-pbi/)
 - [「それ、×です。」という理不尽クイズアプリを作りました](https://write-down.com/posts/sore-batsu-quiz-app/)
 - [Claude API × GitHub Actions で自分好みのトレンドを自動生成する](https://write-down.com/posts/claude-api-github-actions-trends/)
