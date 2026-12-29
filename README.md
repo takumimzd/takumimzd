@@ -1,6 +1,6 @@
-🏢 株式会社SmartHR プロダクトエンジニア（2025/2 〜 現在）
+株式会社SmartHR プロダクトエンジニア（2025/2 〜 現在）
 
-🏃 個人ブログ: [write-down.com](https://write-down.com)
+[write-down.com](https://write-down.com)
 
 <details>
 <summary>その他のブログ</summary>
