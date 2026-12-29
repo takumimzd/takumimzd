@@ -3,8 +3,7 @@
 [write-down.com](https://write-down.com)
 
 <details>
-<summary>その他のブログ</summary>
-
+<summary>ブログ、登壇資料など</summary>
 - [TUNAGの新フロントエンドを支える技術と設計](https://tech.stmn.co.jp/entry/2023/08/15/112732)
 - [MSWのモック作成をもう少しだけ自動化する](https://zenn.dev/stmn_inc/articles/1b30b0ac43515b)
 - [軽量なグローバル状態管理ライブラリ「zustand」](https://zenn.dev/stmn_inc/articles/f1101cfa20dedc)
@@ -15,12 +14,6 @@
 - [React SuspenseによるWeb Vitalsの改善](https://zenn.dev/mzd/articles/0b2e54eac31ceb)
 - [[Typescript]便利なUtility Types](https://zenn.dev/mzd/articles/1967b161f35f0e)
 - [Storybookについて調べてみました。](https://tech.stmn.co.jp/entry/2021/05/17/155842)
-
-</details>
-
-<details>
-<summary>登壇資料など</summary>
-
 - [レガシーフロントエンドをリプレイスしたら開発生産性が向上しました](https://speakerdeck.com/kamio/regasihurontoendowo-ripureisusitara-kai-fa-sheng-chan-xing-gaxiang-shang-simasita)
 - [レガシーフロントエンドをNext.jsにリプレイス「開発生産性の向上」を感じさせてくれた5つのこと](https://logmi.jp/tech/articles/329780)
 
