@@ -3,30 +3,6 @@
 🏃 個人ブログ: [write-down.com](https://write-down.com)
 
 <details>
-<summary>個人ブログの記事</summary>
-
-<!-- BLOG-POST-LIST:START -->
-- [PRを小さくするには、PBIを小さくすれば良いのでは](https://write-down.com/posts/small-pr-small-pbi/)
-- [「それ、×です。」という理不尽クイズアプリを作りました](https://write-down.com/posts/sore-batsu-quiz-app/)
-- [Claude API × GitHub Actions で自分好みのトレンドを自動生成する](https://write-down.com/posts/claude-api-github-actions-trends/)
-- [react-doctorで始めるReactコード診断](https://write-down.com/posts/react-doctor-code-diagnosis/)
-- [「運良いよね」と言われる話](https://write-down.com/posts/luck-and-effort/)
-- [記事からスライドを自動生成する仕組みを作った](https://write-down.com/posts/auto-generate-slides-from-articles/)
-- [neverthrowは何を解決するのか](https://write-down.com/posts/neverthrow-explained/)
-- [フロントエンドのビルドを理解する](https://write-down.com/posts/frontend-build-explained/)
-- [useEffectのクリーンアップでメモリリークを防ぐ](https://write-down.com/posts/react-useeffect-cleanup-memory-leak/)
-- [仕様駆動開発とTips](https://write-down.com/posts/spec-driven-development-tips/)
-- [RSSで個人ブログの記事をREADMEに自動反映する](https://write-down.com/posts/rss-readme-auto-update/)
-- [JavaScriptのイベント伝搬を理解する](https://write-down.com/posts/javascript-event-propagation/)
-- [ReactがUIを表示するまでの4つのフェーズとConcurrent Rendering](https://write-down.com/posts/react-rendering-phases-concurrent/)
-- [個人ブログを作りました](https://write-down.com/posts/built-personal-blog/)
-- [Yes/Noで答えられる「相談」を心がけている](https://write-down.com/posts/yes-no-questions/)
-- [UI = f(state)とは何なのか](https://write-down.com/posts/ui-equals-f-state/)
-<!-- BLOG-POST-LIST:END -->
-
-</details>
-
-<details>
 <summary>その他のブログ</summary>
 
 - [TUNAGの新フロントエンドを支える技術と設計](https://tech.stmn.co.jp/entry/2023/08/15/112732)
