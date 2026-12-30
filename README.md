@@ -5,6 +5,7 @@
 <details>
 <summary>ブログ、登壇資料など</summary>
   
+- [マニュアルテストをClaude CodeがE2Eで実施する —— テストスイートのURLを渡すだけで、結果の記録まで](https://tech.smarthr.jp/entry/2026/12/22/160640)
 - [TUNAGの新フロントエンドを支える技術と設計](https://tech.stmn.co.jp/entry/2023/08/15/112732)
 - [MSWのモック作成をもう少しだけ自動化する](https://zenn.dev/stmn_inc/articles/1b30b0ac43515b)
 - [軽量なグローバル状態管理ライブラリ「zustand」](https://zenn.dev/stmn_inc/articles/f1101cfa20dedc)
